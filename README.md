@@ -1,5 +1,7 @@
 # csv-profiler-lite
 
+[![CI](https://github.com/DarkSoul-96/csv-profiler-lite/actions/workflows/ci.yml/badge.svg)](https://github.com/DarkSoul-96/csv-profiler-lite/actions/workflows/ci.yml)
+
 A dependency-free Python CLI that profiles a CSV file in seconds: row and
 column counts, missing values, inferred column types (integer, float,
 boolean, date, text), uniqueness, top values, duplicate rows, and basic
